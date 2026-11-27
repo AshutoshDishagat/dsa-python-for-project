@@ -13,7 +13,7 @@ for i in range(n - 1, 0, -1):
 
     left = "* " * i
     spaces = "  " * (2 * (n - i))
-    right= "* " * i +1
+    right= "* " * i +1 
 
     print(left + spaces + right)
 
