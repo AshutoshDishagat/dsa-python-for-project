@@ -16,6 +16,9 @@ class Student:
     def display(self):
         print("Roll_no: ", self.roll_no)  
         print("Name: ", self.name)  
+        print("Marks: ", self.marks)
+        # print("Addmition Date: ", self.addmition_date)
+
     
         
 
@@ -54,7 +57,8 @@ class Department:
 
 s1 = Student(1,"Ashutosh")
 s2 = Student(2,"Rohit")
-s1.display()
+# s1.display()
+
 try: 
     s1.set_marks(86)
 except ValueError as e:
