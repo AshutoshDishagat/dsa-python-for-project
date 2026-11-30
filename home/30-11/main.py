@@ -34,12 +34,13 @@ class Circle:
 # Q4. Store all radii in a list and calculate the Mean, Median, and Mode using the statistics module (5)
 class shapemanager:
 
+
     def __init__(self):
         self.list = []
 
     def add_shape(self, shape):
         self.list.append(shape)
-                      
+
 
 
         
