@@ -26,6 +26,7 @@ class BST:
                         return
                     else:
                         temp=temp.right
+
     def inorder(self, rt):
         if rt is None:
             return
@@ -33,6 +34,7 @@ class BST:
             self.inorder(rt.left)
             print(rt.data, end=" ")
             self.inorder(rt.right)
+
     def preorder(self, rt):
         if rt is None:
             return
@@ -40,6 +42,7 @@ class BST:
             print(rt.data, end=" ")
             self.preorder(rt.left)
             self.preorder(rt.right)
+
     def postorder(self, rt):
         if rt is None:
             return
@@ -47,6 +50,7 @@ class BST:
             self.postorder(rt.left)
             self.postorder(rt.right)
             print(rt.data, end=" ")
+
     def findminmax(self):
         temp=self.root
         while temp.left:
@@ -66,11 +70,16 @@ b1.insert(Node(450))
 b1.insert(Node(0))
 b1.insert(Node(65))
 b1.insert(Node(300))
+
 print("\nInorder: ")
 b1.inorder(b1.root)
+
 # print("\nNo of nodes: ",b1.cnt)
+
 print("\nPreorder: ")
 b1.preorder(b1.root)
+
 print("\nPostorder: ")
 b1.postorder(b1.root)
+
 b1.findminmax()
