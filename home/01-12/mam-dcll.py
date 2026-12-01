@@ -71,6 +71,7 @@ class DCLinkedList:
                 if temp == self.head:
                     print("Value not present")
                     return
+                
             temp.prev.next = temp.next
             if temp.next:
                 temp.next.prev=temp.prev
