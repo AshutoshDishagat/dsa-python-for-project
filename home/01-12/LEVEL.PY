@@ -19,34 +19,31 @@ def insert(root, data):
 
 # Non-recursive Level Order Traversal
 def level_order(root):
-
     if root is None:
         print("Tree is empty")
         return
 
     queue = []
     front = 0
-    level=1
+    level = 1
     queue.append(root)
 
     while front < len(queue):
-        
         count = len(queue) - front
-        print("Level", level, ":", count, "nodes")
-        
-        for i in range(count):
+        print(f"Level {level} ({count} nodes):", end=" ")
+
+        for _ in range(count):
             current = queue[front]
             front += 1
-
             print(current.data, end=" ")
 
             if current.left is not None:
                 queue.append(current.left)
-
             if current.right is not None:
                 queue.append(current.right)
-        level+=1
 
+        print()  # <-- Fix: move to the next line after finishing a level
+        level += 1
 # Main Program
 root = None
 
