@@ -33,6 +33,7 @@ def level_order(root):
         print(f"Level {level} ({count} nodes):", end=" ")
 
         for _ in range(count):
+            
             current = queue[front]
             front += 1
             print(current.data, end=" ")
