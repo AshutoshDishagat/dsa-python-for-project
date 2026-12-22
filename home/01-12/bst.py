@@ -10,7 +10,7 @@ class BST:
        
     def insert(self, new_node):
         if self.root is None: ##BST is empty
-            self.root=new_node
+            self.root=new_node# 
         else:
             temp=self.root
             while True:
