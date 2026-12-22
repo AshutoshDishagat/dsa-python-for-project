@@ -18,5 +18,11 @@ class Queue:
         self.rear = new_node
 
     def denque(self):
-            
+        if self.rear is None:
+            return "Empty"
+        temp = self.head
+        self.head = temp.next
+
+
+        
                 
