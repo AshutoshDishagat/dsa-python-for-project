@@ -6,7 +6,7 @@ def merge_sort(arr):
     left = merge_sort(arr[:mid])
     right = merge_sort(arr[mid:])
 
-    return merge(left+right)
+    return merge(left,right)
 
 def merge(left,right):
     result = []
@@ -14,5 +14,17 @@ def merge(left,right):
 
     while i < len(left) and j < len(right):
         if left[i] <= right[j]:
-            
-             
+            result.append(left[i])
+            i += 1
+        else:
+            result.append(right[j])
+
+            j += 1
+
+    result.extend(left[i:])
+    result.extend(right[j:])
+    return result
+
+num = [10,7,3,2,9,4]
+sorted_numbers = merge_sort(num)
+print(sorted_numbers)                
